@@ -2,6 +2,8 @@
 
 The workbook benchmark is the organizer's Problem B, 嵌入式社区养老服务站的建设与优化问题. Obtain the archive through the [official competition announcement](https://shumo.neepu.edu.cn/info/1121/2171.htm); the workbooks are not redistributed here. To run the full benchmark, place the five original spreadsheets under `inputs/` as `Attachment-1.xlsx` through `Attachment-5.xlsx`. The SHA-256 checks identify the exact files used for the computations; the organizer did not issue these checksums. Archive access is subject to the organizer's controls.
 
+Run `python verify_inputs.py` to check all five files before running the benchmark. It exits nonzero and lists each missing or mismatched workbook. To check a download outside the checkout, use `python verify_inputs.py --input-dir /path/to/workbooks`. The option only changes where the verifier reads; the benchmark scripts still read from `inputs/`. Matching hashes establish file identity, not the correctness of the benchmark results.
+
 To test the capped subsidy case without external data:
 
 ```sh
